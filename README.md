@@ -1,25 +1,40 @@
-# Olá, eu sou o Hawilla
+# Olá, sou Hawilla Vieira!
 
-Estou estudando Engenharia de Dados e desenvolvendo projetos práticos para aplicar o que venho aprendendo.
+Graduado em Engenharia de Software e pós-graduando em
+Inteligência Artificial e Aprendizado de Máquina pela PUC Minas.
 
-Atualmente estudo:
+Meu foco é Engenharia de IA e o desenvolvimento de projetos
+práticos de Machine Learning.
+
+## Conhecimentos em desenvolvimento
 
 - Python
-- Pandas
-- PostgreSQL
-- ETL
+- Inteligência Artificial
+- Machine Learning
+- Processamento de Linguagem Natural (NLP)
+- Scikit-learn
+- Treinamento e avaliação de modelos
 - Git e GitHub
 
 ## Projetos
 
-### Pipeline de Vendas
+### [HawiBot](https://github.com/hawillasilva13/HawiBot)
 
-Projeto criado durante meus estudos de Engenharia de Dados.
+Recepcionista virtual demonstrativo que utiliza Machine
+Learning e NLP para classificação de intenções.
 
-O pipeline lê dados de um arquivo CSV, realiza validações e transformações com Python e Pandas e depois carrega os dados em um banco PostgreSQL.
+Tecnologias: Python, Scikit-learn, HTML, CSS e JavaScript.
 
-Pretendo continuar evoluindo esse projeto conforme avanço nos estudos.
+### [Pipeline de Vendas](https://github.com/hawillasilva13/pipeline_vendas)
 
-## Atualmente estudando
+Pipeline ETL utilizando Python, Pandas e PostgreSQL.
 
-Estou aprofundando meus conhecimentos em Engenharia de Dados, bancos de dados e construção de pipelines.
+## Formação acadêmica
+
+- Pós-graduação em Inteligência Artificial e Aprendizado
+  de Máquina — PUC Minas (em andamento).
+- Bacharelado em Engenharia de Software — UNICID.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/hawilla/)
